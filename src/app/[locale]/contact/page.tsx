@@ -2,7 +2,7 @@ import { Suspense, use } from "react";
 import type { Metadata } from "next";
 import { useTranslations } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { Phone, Mail, MapPin, MessageCircle, Clock } from "lucide-react";
+import { Phone, Mail, MessageCircle, Clock } from "lucide-react";
 import Reveal from "@/components/Reveal";
 import ContactForm from "@/components/ContactForm";
 import { site, whatsappLink } from "@/lib/site";
@@ -17,11 +17,10 @@ export default function ContactPage({ params }: { params: Promise<{ locale: stri
   const { locale } = use(params);
   setRequestLocale(locale);
   const t = useTranslations("contact");
-  const addr = site.address[locale as "en" | "ar"];
 
   const channels = [
     { icon: Phone, label: t("callUs"), value: site.phone, href: site.phoneHref, ltr: true },
-    { icon: MessageCircle, label: t("whatsapp"), value: `+${site.whatsapp}`, href: whatsappLink(""), ltr: true, external: true },
+    { icon: MessageCircle, label: t("whatsapp"), value: site.phone, href: whatsappLink(""), ltr: true, external: true },
     { icon: Mail, label: t("emailUs"), value: site.email, href: `mailto:${site.email}`, ltr: true },
   ];
 
@@ -53,13 +52,6 @@ export default function ContactPage({ params }: { params: Promise<{ locale: stri
           </ul>
 
           <div className="mt-8 space-y-3 text-ink-soft">
-            <a href={site.mapUrl} target="_blank" rel="noopener noreferrer" className="flex items-start gap-3 hover:text-ink">
-              <MapPin className="mt-1 size-4 shrink-0 text-teal" aria-hidden />
-              <span>
-                <span className="block font-medium text-ink">{t("visit")}</span>
-                {addr}
-              </span>
-            </a>
             <p className="flex items-center gap-3">
               <Clock className="size-4 shrink-0 text-teal" aria-hidden />
               {t("hours")}

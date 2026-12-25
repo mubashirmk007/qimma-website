@@ -7,7 +7,7 @@ import { AnimatePresence, motion } from "motion/react";
 import { MessageCircle, Mail } from "lucide-react";
 import { site, whatsappLink } from "@/lib/site";
 
-const interestKeys = ["einvoice", "software", "parts", "other"] as const;
+const interestKeys = ["einvoice", "software", "custom", "parts", "other"] as const;
 
 const field =
   "mt-1.5 w-full rounded-xl border border-line bg-white px-4 py-3 text-ink placeholder:text-steel focus:border-teal focus:outline-none focus:ring-2 focus:ring-teal/25";

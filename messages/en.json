@@ -1,11 +1,12 @@
 {
   "meta": {
-    "title": "Qimma Systems | Business software and industrial parts in the UAE",
-    "description": "UAE e-invoicing, POS, inventory and e-commerce software, plus bearings, valves, hydraulics and fasteners delivered across the Emirates."
+    "title": "NOVIRAH | Computer systems, software and industrial products in the UAE",
+    "description": "NOVIRAH builds billing, e-invoicing and custom software, web pages and computer systems, and trades industrial instruments, transmitters, switches, gauges and spare parts across the UAE."
   },
   "brand": {
-    "name": "Qimma Systems",
-    "tagline": "Software that runs your business. Parts that keep it running."
+    "name": "NOVIRAH",
+    "tagline": "Innovative Solutions. Reliable Support.",
+    "descriptor": "Computer systems, software solutions and industrial products trading"
   },
   "nav": {
     "home": "Home",
@@ -22,8 +23,8 @@
   },
   "hero": {
     "kicker": "UAE e-invoicing is mandatory from 2027",
-    "title": "Your invoices, your stock, your spare parts. One partner in the UAE.",
-    "body": "We build the software UAE businesses use every day, from compliant e-invoices to point of sale, and we supply the industrial parts that keep their sites running.",
+    "title": "Software, computer systems and industrial products. One partner in the UAE.",
+    "body": "We build billing and e-invoicing software, custom applications and web pages for shops and businesses, and we supply the instruments, transmitters and spare parts that keep industrial sites running.",
     "primary": "Get e-invoicing ready",
     "secondary": "Browse industrial parts"
   },
@@ -36,10 +37,22 @@
     "amount": "AED 18,375.00",
     "vat": "VAT 5% included",
     "steps": [
-      { "title": "Created in Qimma", "detail": "Mandatory fields checked" },
-      { "title": "Converted to PINT AE", "detail": "Structured XML" },
-      { "title": "Sent via your ASP", "detail": "Peppol network" },
-      { "title": "Reported to the FTA", "detail": "Buyer receives it" }
+      {
+        "title": "Created in NOVIRAH",
+        "detail": "Mandatory fields checked"
+      },
+      {
+        "title": "Converted to PINT AE",
+        "detail": "Structured XML"
+      },
+      {
+        "title": "Sent via your ASP",
+        "detail": "Peppol network"
+      },
+      {
+        "title": "Reported to the FTA",
+        "detail": "Buyer receives it"
+      }
     ],
     "done": "Delivered and reported"
   },
@@ -52,96 +65,350 @@
     "passed": "This phase is now live"
   },
   "stats": [
-    { "value": "6", "label": "business apps, one login" },
-    { "value": "2,400+", "label": "stocked part numbers" },
-    { "value": "24h", "label": "delivery within Dubai and Sharjah" },
-    { "value": "7", "label": "Emirates covered" }
+    {
+      "value": "7",
+      "label": "business apps, one login"
+    },
+    {
+      "value": "2,400+",
+      "label": "stocked part numbers"
+    },
+    {
+      "value": "24h",
+      "label": "delivery within Dubai and Sharjah"
+    },
+    {
+      "value": "7",
+      "label": "Emirates covered"
+    }
   ],
   "home": {
     "softwareTitle": "Software for the work you do every day",
-    "softwareBody": "Each app works on its own and gets better together. Sales from your POS land in inventory, and every invoice goes out e-invoicing compliant.",
+    "softwareBody": "Ready-made apps for billing, stock and online sales, plus software and web pages built to your requirements. Every invoice goes out e-invoicing compliant.",
     "softwareLink": "See all software",
-    "hardwareTitle": "Industrial parts, in stock in the UAE",
-    "hardwareBody": "The parts maintenance teams reorder most, sourced from approved manufacturers and delivered to your site.",
+    "hardwareTitle": "Industrial instruments and parts, supplied in the UAE",
+    "hardwareBody": "Transmitters, switches, gauges and the spares maintenance teams reorder most, sourced from approved manufacturers and delivered to your site.",
     "hardwareLink": "View the parts catalogue",
     "whyTitle": "Why businesses choose us",
     "why": [
-      { "title": "Built for UAE rules", "body": "VAT, e-invoicing, WPS payroll and Arabic invoices are handled from day one, not added later." },
-      { "title": "Local support in two languages", "body": "Our team in Dubai answers in English and Arabic, by phone, WhatsApp or on site." },
-      { "title": "One supplier, fewer invoices", "body": "Buy your software subscriptions and your spare parts from one account with one monthly statement." },
-      { "title": "Your data stays in the region", "body": "Hosted on UAE data centres with daily backups and role-based access for your staff." }
+      {
+        "title": "Built for UAE rules",
+        "body": "VAT, e-invoicing, WPS payroll and Arabic invoices are handled from day one, not added later."
+      },
+      {
+        "title": "Local support in two languages",
+        "body": "Our team in Dubai answers in English and Arabic, by phone, WhatsApp or on site."
+      },
+      {
+        "title": "One supplier, fewer invoices",
+        "body": "Software, computer systems and industrial products from one account with one monthly statement."
+      },
+      {
+        "title": "Your data stays in the region",
+        "body": "Hosted on UAE data centres with daily backups and role-based access for your staff."
+      }
     ],
     "ctaTitle": "Not sure where to start?",
     "ctaBody": "Tell us your annual revenue and how you invoice today. We will tell you your e-invoicing deadline and what you need before it.",
-    "ctaButton": "Talk to us on WhatsApp"
+    "ctaButton": "Talk to us on WhatsApp",
+    "divisionsTitle": "Two divisions, one team",
+    "divisions": [
+      {
+        "title": "Computer and software",
+        "body": "Billing applications, custom software, web pages, computer systems and programming.",
+        "href": "/software"
+      },
+      {
+        "title": "Industrial products trading",
+        "body": "Transmitters, switches, converters, instruments, gauges and industrial hardware.",
+        "href": "/hardware"
+      }
+    ]
   },
   "software": {
     "title": "Business software",
-    "intro": "Cloud apps for UAE companies, from a single shop to a multi-branch group. Arabic and English, VAT ready, priced per month.",
+    "intro": "Cloud apps for UAE shops and companies, from a single counter to a multi-branch group, plus software, web pages and computer systems built to your requirements.",
     "features": "What it does",
     "demo": "Book a demo",
     "popular": "Most requested",
     "items": [
       {
         "id": "einvoice",
-        "name": "Qimma E-Invoice",
+        "name": "NOVIRAH E-Invoice",
         "summary": "Issue, send and receive UAE e-invoices through an accredited service provider without changing how your team works.",
-        "features": ["PINT AE XML generated automatically", "Connected to an accredited ASP", "Credit notes and self-billing", "Arabic and English PDF copies"]
+        "features": [
+          "PINT AE XML generated automatically",
+          "Connected to an accredited ASP",
+          "Credit notes and self-billing",
+          "Arabic and English PDF copies"
+        ]
+      },
+      {
+        "id": "billing",
+        "name": "NOVIRAH Billing",
+        "summary": "Simple billing software for shops and retail counters. Print or share VAT invoices in seconds.",
+        "features": [
+          "Barcode scanning and quick search",
+          "VAT invoices in Arabic and English",
+          "Daily sales and cash reports",
+          "Customer accounts and credit"
+        ]
       },
       {
         "id": "pos",
-        "name": "Qimma POS",
+        "name": "NOVIRAH POS",
         "summary": "Fast checkout for retail and restaurants, online or offline, with receipts that meet FTA rules.",
-        "features": ["Works offline, syncs later", "Card, cash and split payments", "Shift and cash drawer reports", "Multi-branch pricing"]
+        "features": [
+          "Works offline, syncs later",
+          "Card, cash and split payments",
+          "Shift and cash drawer reports",
+          "Multi-branch pricing"
+        ]
       },
       {
         "id": "inventory",
-        "name": "Qimma Inventory",
+        "name": "NOVIRAH Inventory",
         "summary": "Know what is in every warehouse and van, and reorder before you run out.",
-        "features": ["Barcode and batch tracking", "Reorder alerts by location", "Stock transfers between branches", "Purchase orders to suppliers"]
+        "features": [
+          "Barcode and batch tracking",
+          "Reorder alerts by location",
+          "Stock transfers between branches",
+          "Purchase orders to suppliers"
+        ]
       },
       {
         "id": "commerce",
-        "name": "Qimma Commerce",
+        "name": "NOVIRAH Commerce",
         "summary": "An online store that shares stock and prices with your shop, with UAE payment gateways and delivery partners.",
-        "features": ["Arabic and English storefront", "Local payment gateways", "Courier integration", "Shared stock with POS"]
+        "features": [
+          "Arabic and English storefront",
+          "Local payment gateways",
+          "Courier integration",
+          "Shared stock with POS"
+        ]
       },
       {
         "id": "accounting",
-        "name": "Qimma Books",
+        "name": "NOVIRAH Books",
         "summary": "Accounting and VAT returns that fill themselves from your sales and purchases.",
-        "features": ["VAT 201 return figures", "Bank reconciliation", "Receivables and payables", "Corporate tax schedules"]
+        "features": [
+          "VAT 201 return figures",
+          "Bank reconciliation",
+          "Receivables and payables",
+          "Corporate tax schedules"
+        ]
       },
       {
         "id": "payroll",
-        "name": "Qimma Payroll",
+        "name": "NOVIRAH Payroll",
         "summary": "Pay staff on time through WPS and keep leave, gratuity and visas in one place.",
-        "features": ["WPS SIF file export", "End of service gratuity", "Leave and attendance", "Document expiry reminders"]
+        "features": [
+          "WPS SIF file export",
+          "End of service gratuity",
+          "Leave and attendance",
+          "Document expiry reminders"
+        ]
+      }
+    ],
+    "productsTitle": "Ready-made apps",
+    "servicesTitle": "Built to your requirements",
+    "servicesIntro": "When an off-the-shelf app does not fit, we design and build it for you.",
+    "contact": "Discuss your project",
+    "services": [
+      {
+        "id": "custom",
+        "name": "Custom software development",
+        "summary": "Software developed around your own workflow, from a single internal tool to a full business system.",
+        "features": [
+          "Requirement study and design",
+          "Web, desktop or mobile",
+          "Integration with your existing systems",
+          "Support after launch"
+        ]
+      },
+      {
+        "id": "web",
+        "name": "Web page development",
+        "summary": "Company websites and web pages designed and developed to suit your business, in Arabic and English.",
+        "features": [
+          "Bilingual, mobile-friendly design",
+          "Product and service catalogues",
+          "Enquiry and WhatsApp forms",
+          "Hosting and updates"
+        ]
+      },
+      {
+        "id": "systems",
+        "name": "Computer systems and programming",
+        "summary": "Computer designing, programming and system setup for offices, shops and industrial sites.",
+        "features": [
+          "Hardware selection and setup",
+          "POS terminals and peripherals",
+          "Networking and backups",
+          "Programming and automation"
+        ]
       }
     ]
   },
   "hardware": {
-    "title": "Industrial parts",
-    "intro": "Fast-moving spares for factories, workshops, MEP contractors and facility teams. Ask for a quote and we confirm price and stock within one working day.",
+    "title": "Industrial products",
+    "intro": "Instrumentation, control components and fast-moving spares for factories, plants, workshops, MEP contractors and facility teams. Ask for a quote and we confirm price and stock within one working day.",
     "quote": "Request a quote",
     "specs": "Common specifications",
     "filterAll": "All",
     "note": "Need a part that is not listed? Send us the part number or a photo and we will source it.",
     "categories": {
+      "instrumentation": "Instrumentation",
+      "control": "Control and electrical",
       "rotating": "Rotating",
       "fluid": "Fluid power",
       "fixing": "Fixing",
       "drive": "Power transmission"
     },
     "items": [
-      { "id": "bearings", "category": "rotating", "name": "Ball and roller bearings", "summary": "Deep groove, tapered, spherical and pillow block bearings for motors, pumps and conveyors.", "specs": ["Bore 10 to 200 mm", "Sealed and open types", "C3 clearance available"] },
-      { "id": "valves", "category": "fluid", "name": "Industrial valves", "summary": "Ball, gate, globe, butterfly and check valves for water, oil and gas lines.", "specs": ["DN15 to DN300", "PN16 and Class 150/300", "Carbon and stainless steel"] },
-      { "id": "hydraulics", "category": "fluid", "name": "Hydraulic hoses and fittings", "summary": "High-pressure hose assemblies made to length, with JIC, BSP and ORFS fittings.", "specs": ["1SN, 2SN and 4SH hose", "Up to 420 bar", "Crimped to order"] },
-      { "id": "flanges", "category": "fluid", "name": "Pipe fittings and flanges", "summary": "Elbows, tees, reducers and flanges for process piping and MEP work.", "specs": ["ASME B16.5 and B16.9", "Weld neck and slip-on", "SS316, A105 and GI"] },
-      { "id": "fasteners", "category": "fixing", "name": "Fasteners and anchors", "summary": "Bolts, nuts, studs and anchors for structural, marine and general use.", "specs": ["Grade 8.8 to 12.9", "A2 and A4 stainless", "Hot-dip galvanised"] },
-      { "id": "seals", "category": "fixing", "name": "Seals, O-rings and gaskets", "summary": "Mechanical seals, O-ring kits and spiral wound gaskets for pumps and flanges.", "specs": ["NBR, Viton and EPDM", "Metric and imperial", "Spiral wound to ASME B16.20"] },
-      { "id": "belts", "category": "drive", "name": "V-belts and timing belts", "summary": "Classic, wedge and synchronous belts with matching pulleys for HVAC and production lines.", "specs": ["A, B, C, SPA, SPB, SPZ", "HTD and T-profile", "Oil and heat resistant"] },
-      { "id": "motors", "category": "drive", "name": "Electric motors and gearboxes", "summary": "IE3 induction motors and worm or helical gearboxes, rated for Gulf summer heat.", "specs": ["0.37 to 200 kW", "IP55, 50 Hz", "Foot and flange mount"] }
+      {
+        "id": "transmitters",
+        "category": "instrumentation",
+        "name": "Transmitters",
+        "summary": "Pressure, differential pressure, temperature and level transmitters with related measurement equipment.",
+        "specs": [
+          "4-20 mA and HART output",
+          "Gauge, absolute and DP ranges",
+          "Flameproof options available"
+        ]
+      },
+      {
+        "id": "gauges",
+        "category": "instrumentation",
+        "name": "Instruments and gauges",
+        "summary": "Analog and digital instruments, pressure gauges, thermometers and measurement devices.",
+        "specs": [
+          "Dial sizes 63 to 150 mm",
+          "Glycerine-filled and dry types",
+          "Digital panel meters"
+        ]
+      },
+      {
+        "id": "switches",
+        "category": "control",
+        "name": "Switches and relays",
+        "summary": "Pressure, level and limit switches, plus relays and switching components for control panels.",
+        "specs": [
+          "SPDT and DPDT contacts",
+          "DIN rail and plug-in relays",
+          "24 V DC and 230 V AC coils"
+        ]
+      },
+      {
+        "id": "converters",
+        "category": "control",
+        "name": "Signal converters",
+        "summary": "Signal and measurement converters, isolators and splitters for industrial systems.",
+        "specs": [
+          "mA, V, RTD and thermocouple inputs",
+          "Galvanic isolation",
+          "DIN rail mounting"
+        ]
+      },
+      {
+        "id": "hardware",
+        "category": "control",
+        "name": "Electrical and industrial hardware",
+        "summary": "Controllers, sensors, terminal blocks, interface modules and related panel hardware.",
+        "specs": [
+          "PID and process controllers",
+          "Proximity and photo sensors",
+          "Terminal blocks and relay interfaces"
+        ]
+      },
+      {
+        "id": "bearings",
+        "category": "rotating",
+        "name": "Ball and roller bearings",
+        "summary": "Deep groove, tapered, spherical and pillow block bearings for motors, pumps and conveyors.",
+        "specs": [
+          "Bore 10 to 200 mm",
+          "Sealed and open types",
+          "C3 clearance available"
+        ]
+      },
+      {
+        "id": "valves",
+        "category": "fluid",
+        "name": "Industrial valves",
+        "summary": "Ball, gate, globe, butterfly and check valves for water, oil and gas lines.",
+        "specs": [
+          "DN15 to DN300",
+          "PN16 and Class 150/300",
+          "Carbon and stainless steel"
+        ]
+      },
+      {
+        "id": "hydraulics",
+        "category": "fluid",
+        "name": "Hydraulic hoses and fittings",
+        "summary": "High-pressure hose assemblies made to length, with JIC, BSP and ORFS fittings.",
+        "specs": [
+          "1SN, 2SN and 4SH hose",
+          "Up to 420 bar",
+          "Crimped to order"
+        ]
+      },
+      {
+        "id": "flanges",
+        "category": "fluid",
+        "name": "Pipe fittings and flanges",
+        "summary": "Elbows, tees, reducers and flanges for process piping and MEP work.",
+        "specs": [
+          "ASME B16.5 and B16.9",
+          "Weld neck and slip-on",
+          "SS316, A105 and GI"
+        ]
+      },
+      {
+        "id": "fasteners",
+        "category": "fixing",
+        "name": "Fasteners and anchors",
+        "summary": "Bolts, nuts, studs and anchors for structural, marine and general use.",
+        "specs": [
+          "Grade 8.8 to 12.9",
+          "A2 and A4 stainless",
+          "Hot-dip galvanised"
+        ]
+      },
+      {
+        "id": "seals",
+        "category": "fixing",
+        "name": "Seals, O-rings and gaskets",
+        "summary": "Mechanical seals, O-ring kits and spiral wound gaskets for pumps and flanges.",
+        "specs": [
+          "NBR, Viton and EPDM",
+          "Metric and imperial",
+          "Spiral wound to ASME B16.20"
+        ]
+      },
+      {
+        "id": "belts",
+        "category": "drive",
+        "name": "V-belts and timing belts",
+        "summary": "Classic, wedge and synchronous belts with matching pulleys for HVAC and production lines.",
+        "specs": [
+          "A, B, C, SPA, SPB, SPZ",
+          "HTD and T-profile",
+          "Oil and heat resistant"
+        ]
+      },
+      {
+        "id": "motors",
+        "category": "drive",
+        "name": "Electric motors and gearboxes",
+        "summary": "IE3 induction motors and worm or helical gearboxes, rated for Gulf summer heat.",
+        "specs": [
+          "0.37 to 200 kW",
+          "IP55, 50 Hz",
+          "Foot and flange mount"
+        ]
+      }
     ]
   },
   "einv": {
@@ -149,32 +416,80 @@
     "intro": "The Ministry of Finance is replacing paper and PDF tax invoices with structured e-invoices exchanged through Accredited Service Providers (ASPs). Here is what it means for your business and how we help.",
     "whatTitle": "What changes",
     "what": [
-      { "title": "Invoices become data", "body": "B2B and B2G invoices must be sent as structured files in the UAE format, not as PDFs or paper." },
-      { "title": "You need an accredited provider", "body": "Every business in scope must appoint an Accredited Service Provider to exchange invoices on its behalf." },
-      { "title": "The tax authority sees them", "body": "Invoice data is reported to the Federal Tax Authority as invoices are exchanged." }
+      {
+        "title": "Invoices become data",
+        "body": "B2B and B2G invoices must be sent as structured files in the UAE format, not as PDFs or paper."
+      },
+      {
+        "title": "You need an accredited provider",
+        "body": "Every business in scope must appoint an Accredited Service Provider to exchange invoices on its behalf."
+      },
+      {
+        "title": "The tax authority sees them",
+        "body": "Invoice data is reported to the Federal Tax Authority as invoices are exchanged."
+      }
     ],
     "timelineTitle": "Phased rollout",
     "timelineNote": "Dates from Ministerial Decision No. 244 of 2025 as amended in May 2026. Always confirm your own obligations on mof.gov.ae.",
     "appoint": "Appoint an ASP by",
     "golive": "Go live by",
     "phases": [
-      { "who": "Businesses with annual revenue of AED 50 million or more", "appoint": "30 Oct 2026", "golive": "1 Jan 2027", "date": "2027-01-01" },
-      { "who": "Businesses with annual revenue below AED 50 million", "appoint": "31 Mar 2027", "golive": "1 Jul 2027", "date": "2027-07-01" },
-      { "who": "Government entities", "appoint": "31 Mar 2027", "golive": "1 Oct 2027", "date": "2027-10-01" }
+      {
+        "who": "Businesses with annual revenue of AED 50 million or more",
+        "appoint": "30 Oct 2026",
+        "golive": "1 Jan 2027",
+        "date": "2027-01-01"
+      },
+      {
+        "who": "Businesses with annual revenue below AED 50 million",
+        "appoint": "31 Mar 2027",
+        "golive": "1 Jul 2027",
+        "date": "2027-07-01"
+      },
+      {
+        "who": "Government entities",
+        "appoint": "31 Mar 2027",
+        "golive": "1 Oct 2027",
+        "date": "2027-10-01"
+      }
     ],
     "howTitle": "How we get you ready",
     "how": [
-      { "title": "Readiness check", "body": "We review how you invoice today and map your data to the mandatory fields." },
-      { "title": "Connect your provider", "body": "We connect Qimma E-Invoice to an accredited service provider and test with sample invoices." },
-      { "title": "Integrate your systems", "body": "Your ERP, POS or accounting tool sends invoices to us. Or you issue them directly in Qimma." },
-      { "title": "Go live and stay compliant", "body": "We monitor rejected invoices and keep you updated as the rules change." }
+      {
+        "title": "Readiness check",
+        "body": "We review how you invoice today and map your data to the mandatory fields."
+      },
+      {
+        "title": "Connect your provider",
+        "body": "We connect NOVIRAH E-Invoice to an accredited service provider and test with sample invoices."
+      },
+      {
+        "title": "Integrate your systems",
+        "body": "Your ERP, POS or accounting tool sends invoices to us. Or you issue them directly in NOVIRAH."
+      },
+      {
+        "title": "Go live and stay compliant",
+        "body": "We monitor rejected invoices and keep you updated as the rules change."
+      }
     ],
     "faqTitle": "Common questions",
     "faq": [
-      { "q": "Does this apply to businesses that are not VAT registered?", "a": "In general yes. The system covers businesses operating in the UAE whether or not they are VAT registered, apart from specific exclusions in the legislation." },
-      { "q": "Do B2C sales need e-invoices?", "a": "The first phases cover B2B and B2G transactions. Retail sales to consumers are not part of the current rollout." },
-      { "q": "Can I keep my current accounting software?", "a": "Yes. We integrate with your existing system so your team keeps working the way it does now." },
-      { "q": "What happens if I miss the deadline?", "a": "Administrative penalties apply for non-compliance. Starting early leaves time to test and fix data issues." }
+      {
+        "q": "Does this apply to businesses that are not VAT registered?",
+        "a": "In general yes. The system covers businesses operating in the UAE whether or not they are VAT registered, apart from specific exclusions in the legislation."
+      },
+      {
+        "q": "Do B2C sales need e-invoices?",
+        "a": "The first phases cover B2B and B2G transactions. Retail sales to consumers are not part of the current rollout."
+      },
+      {
+        "q": "Can I keep my current accounting software?",
+        "a": "Yes. We integrate with your existing system so your team keeps working the way it does now."
+      },
+      {
+        "q": "What happens if I miss the deadline?",
+        "a": "Administrative penalties apply for non-compliance. Starting early leaves time to test and fix data issues."
+      }
     ],
     "cta": "Check my deadline"
   },
@@ -188,12 +503,13 @@
     "interest": "I am interested in",
     "interests": {
       "einvoice": "E-invoicing",
-      "software": "Other software",
-      "parts": "Industrial parts quote",
+      "software": "Billing or other software",
+      "custom": "Custom software or website",
+      "parts": "Industrial products quote",
       "other": "Something else"
     },
     "message": "Message",
-    "messagePlaceholder": "Tell us what you need. For parts, include part numbers and quantities.",
+    "messagePlaceholder": "Tell us what you need. For industrial products, include part numbers, ranges and quantities.",
     "sendWhatsapp": "Send on WhatsApp",
     "sendEmail": "Send by email",
     "required": "Fill in your name and message so we can reply.",
@@ -204,7 +520,7 @@
     "emailUs": "Email"
   },
   "footer": {
-    "about": "UAE business software and industrial supply, from one local team.",
+    "about": "Computer systems, software solutions and industrial products trading in the UAE.",
     "explore": "Explore",
     "reach": "Reach us",
     "rights": "All rights reserved.",

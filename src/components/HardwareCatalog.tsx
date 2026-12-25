@@ -31,7 +31,7 @@ export default function HardwareCatalog({ limit, showFilter = true }: { limit?: 
                 onClick={() => setFilter(key)}
                 aria-pressed={active}
                 className={clsx(
-                  "relative rounded-full border px-4 py-2 text-sm font-medium transition-colors",
+                  "relative isolate rounded-full border px-4 py-2 text-sm font-medium transition-colors",
                   active ? "border-ink text-white" : "border-line text-ink-soft hover:border-ink hover:text-ink"
                 )}
               >
@@ -49,7 +49,7 @@ export default function HardwareCatalog({ limit, showFilter = true }: { limit?: 
         </div>
       )}
 
-      <motion.ul layout className="grid gap-px overflow-hidden rounded-3xl border border-line bg-line sm:grid-cols-2 lg:grid-cols-4">
+      <motion.ul layout className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         <AnimatePresence mode="popLayout">
           {visible.map((item) => (
             <motion.li
@@ -59,7 +59,7 @@ export default function HardwareCatalog({ limit, showFilter = true }: { limit?: 
               animate={{ opacity: 1, scale: 1 }}
               exit={{ opacity: 0, scale: 0.96 }}
               transition={{ duration: 0.35, ease: [0.16, 1, 0.3, 1] }}
-              className="group flex flex-col bg-paper p-6"
+              className="group flex flex-col rounded-3xl border border-line bg-paper p-6"
             >
               <div className="blueprint relative mb-5 flex aspect-[4/3] items-center justify-center rounded-2xl bg-white text-teal">
                 <PartIcon id={item.id} className="size-28 transition-transform duration-700 group-hover:rotate-[8deg]" />

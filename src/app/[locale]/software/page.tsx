@@ -37,6 +37,7 @@ export default function SoftwarePage({ params }: { params: Promise<{ locale: str
   const t = useTranslations("software");
   const nav = useTranslations("nav");
   const items = t.raw("items") as Sw[];
+  const services = t.raw("services") as Sw[];
   const [featured, ...rest] = items;
 
   return (
@@ -44,6 +45,9 @@ export default function SoftwarePage({ params }: { params: Promise<{ locale: str
       <PageHeader title={t("title")} intro={t("intro")} />
 
       <section className="mx-auto max-w-7xl px-5 py-16 md:px-8 md:py-24">
+        <Reveal>
+          <h2 className="font-display mb-8 text-4xl font-semibold md:text-5xl">{t("productsTitle")}</h2>
+        </Reveal>
         <Reveal className="blueprint-dark grid gap-10 overflow-hidden rounded-[2rem] bg-teal-deep p-7 text-white md:p-12 lg:grid-cols-[1.1fr_0.9fr] lg:gap-16">
           <div>
             <span className="inline-flex rounded-full bg-amber px-3 py-1 text-sm font-semibold text-ink">{t("popular")}</span>
@@ -87,6 +91,39 @@ export default function SoftwarePage({ params }: { params: Promise<{ locale: str
               </div>
             </Reveal>
           ))}
+        </div>
+      </section>
+
+      <section className="blueprint border-y border-line bg-paper-2">
+        <div className="mx-auto max-w-7xl px-5 py-16 md:px-8 md:py-24">
+          <Reveal className="max-w-2xl">
+            <h2 className="font-display text-4xl font-semibold md:text-5xl">{t("servicesTitle")}</h2>
+            <p className="mt-4 text-lg text-ink-soft">{t("servicesIntro")}</p>
+          </Reveal>
+          <div className="mt-10 grid gap-6 lg:grid-cols-3">
+            {services.map((s, i) => (
+              <Reveal key={s.id} delay={i * 0.08} className="flex flex-col rounded-[1.5rem] border border-line bg-white p-7">
+                <span className="inline-flex size-12 items-center justify-center rounded-xl bg-amber-soft text-ink">
+                  <SoftwareIcon id={s.id} className="size-6" />
+                </span>
+                <h3 className="font-display mt-5 text-2xl font-semibold">{s.name}</h3>
+                <p className="mt-3 text-ink-soft">{s.summary}</p>
+                <ul className="mt-5 space-y-2">
+                  {s.features.map((f) => (
+                    <li key={f} className="flex items-start gap-2.5">
+                      <Check className="mt-1 size-4 shrink-0 text-teal" strokeWidth={2.5} aria-hidden />
+                      <span>{f}</span>
+                    </li>
+                  ))}
+                </ul>
+                <div className="mt-auto pt-8">
+                  <Link href="/contact?interest=custom" className="inline-flex rounded-full bg-teal px-5 py-3 font-medium text-white hover:bg-teal-deep">
+                    {t("contact")}
+                  </Link>
+                </div>
+              </Reveal>
+            ))}
+          </div>
         </div>
       </section>
 

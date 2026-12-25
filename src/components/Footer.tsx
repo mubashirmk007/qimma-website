@@ -1,5 +1,5 @@
-import { useLocale, useTranslations } from "next-intl";
-import { Phone, Mail, MapPin, MessageCircle } from "lucide-react";
+import { useTranslations } from "next-intl";
+import { Phone, Mail, MessageCircle } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { site, whatsappLink } from "@/lib/site";
 import { LogoMark } from "./Logo";
@@ -9,7 +9,6 @@ export default function Footer() {
   const nav = useTranslations("nav");
   const brand = useTranslations("brand");
   const c = useTranslations("contact");
-  const locale = useLocale() as "en" | "ar";
   const year = new Date().getFullYear();
 
   return (
@@ -18,7 +17,7 @@ export default function Footer() {
         <div className="max-w-sm">
           <div className="flex items-center gap-3">
             <LogoMark className="size-10" />
-            <span className="font-display text-xl font-semibold text-white">{brand("name")}</span>
+            <span className="font-display text-xl font-semibold tracking-wide text-white">{brand("name")}</span>
           </div>
           <p className="mt-5 text-white/70">{t("about")}</p>
           <p className="mt-3 font-display text-lg text-amber">{brand("tagline")}</p>
@@ -60,10 +59,6 @@ export default function Footer() {
                 <Mail className="size-4 shrink-0 text-amber" aria-hidden />
                 {site.email}
               </a>
-            </li>
-            <li className="flex items-start gap-3">
-              <MapPin className="mt-1 size-4 shrink-0 text-amber" aria-hidden />
-              <span>{site.address[locale]}</span>
             </li>
           </ul>
         </div>

@@ -12,6 +12,7 @@ import CtaBand from "@/components/CtaBand";
 type Stat = { value: string; label: string };
 type Sw = { id: string; name: string; summary: string };
 type Why = { title: string; body: string };
+type Division = { title: string; body: string; href: string };
 
 const whyIcons = [ShieldCheck, Languages, Receipt, Server];
 
@@ -32,6 +33,7 @@ export default function HomePage({ params }: { params: Promise<{ locale: string 
   const stats = root.raw("stats") as Stat[];
   const software = root.raw("software.items") as Sw[];
   const why = t.raw("why") as Why[];
+  const divisions = t.raw("divisions") as Division[];
 
   return (
     <>
@@ -52,6 +54,37 @@ export default function HomePage({ params }: { params: Promise<{ locale: string 
             </Reveal>
           ))}
         </dl>
+      </section>
+
+      {/* Divisions */}
+      <section className="mx-auto max-w-7xl px-5 pt-20 md:px-8 md:pt-28">
+        <Reveal>
+          <h2 className="font-display text-4xl font-semibold md:text-5xl">{t("divisionsTitle")}</h2>
+        </Reveal>
+        <div className="mt-10 grid gap-6 md:grid-cols-2">
+          {divisions.map((d, i) => (
+            <Reveal key={d.href} delay={i * 0.1}>
+              <Link
+                href={d.href}
+                className={`group relative flex h-full flex-col justify-between gap-10 overflow-hidden rounded-[1.75rem] p-8 md:p-10 ${
+                  i === 0 ? "blueprint-dark bg-teal-deep text-white" : "blueprint bg-amber-soft text-ink"
+                }`}
+              >
+                <div>
+                  <h3 className="font-display text-3xl font-semibold md:text-4xl">{d.title}</h3>
+                  <p className={`mt-4 max-w-[44ch] text-lg ${i === 0 ? "text-white/75" : "text-ink-soft"}`}>{d.body}</p>
+                </div>
+                <span
+                  className={`inline-flex size-12 items-center justify-center rounded-full transition-transform group-hover:translate-x-1 rtl:group-hover:-translate-x-1 ${
+                    i === 0 ? "bg-amber text-ink" : "bg-ink text-white"
+                  }`}
+                >
+                  <ArrowRight className="size-5 rtl:-scale-x-100" aria-hidden />
+                </span>
+              </Link>
+            </Reveal>
+          ))}
+        </div>
       </section>
 
       {/* Software */}

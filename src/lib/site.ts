@@ -1,15 +1,10 @@
-// Company details. Replace the placeholders with real ones.
+// Company details for NOVIRAH.
 export const site = {
-  url: "https://qimma-systems.vercel.app",
-  phone: "+971 4 000 0000",
-  phoneHref: "tel:+97140000000",
-  whatsapp: "971500000000", // international format, digits only
-  email: "hello@qimmasystems.ae",
-  address: {
-    en: "Office 1204, Bay Square, Business Bay, Dubai, UAE",
-    ar: "مكتب 1204، باي سكوير، الخليج التجاري، دبي، الإمارات",
-  },
-  mapUrl: "https://maps.google.com/?q=Bay+Square+Business+Bay+Dubai",
+  url: "https://qimma-website.vercel.app",
+  phone: "+971 55 772 2746",
+  phoneHref: "tel:+971557722746",
+  whatsapp: "971557722746", // international format, digits only
+  email: "sales@novirahfz.com",
 } as const;
 
 export function whatsappLink(text: string) {

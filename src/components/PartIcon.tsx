@@ -22,6 +22,44 @@ const hex = (cx: number, cy: number, r: number) =>
   " Z";
 
 const shapes: Record<string, Shape[]> = {
+  transmitters: [
+    { t: "c", cx: 60, cy: 42, r: 28 },
+    { t: "p", d: "M44 34 H76 V50 H44 Z" },
+    { t: "p", d: "M50 42 H58 M62 42 H70" },
+    { t: "p", d: "M52 70 V82 H68 V70" },
+    { t: "p", d: hex(60, 94, 12) },
+    { t: "p", d: "M88 38 H100 V46 H88" },
+  ],
+  gauges: [
+    { t: "c", cx: 60, cy: 54, r: 42 },
+    { t: "c", cx: 60, cy: 54, r: 34 },
+    { t: "p", d: "M33 74 L38 70 M28 54 H34 M33 34 L38 38 M60 26 V32 M87 34 L82 38 M92 54 H86 M87 74 L82 70" },
+    { t: "p", d: "M60 54 L80 38" },
+    { t: "c", cx: 60, cy: 54, r: 4 },
+    { t: "p", d: "M54 96 V106 H66 V96" },
+  ],
+  switches: [
+    { t: "p", d: "M30 18 H90 V96 H30 Z" },
+    { t: "p", d: "M42 30 H78 V52 H42 Z" },
+    { t: "p", d: "M46 66 H56 M64 66 L76 58 M76 66 H74" },
+    { t: "c", cx: 60, cy: 66, r: 3 },
+    { t: "p", d: "M42 96 V108 M54 96 V108 M66 96 V108 M78 96 V108" },
+  ],
+  converters: [
+    { t: "p", d: "M34 24 H86 V96 H34 Z" },
+    { t: "p", d: "M42 48 C 46 38, 50 38, 54 48 S 62 58, 66 48" },
+    { t: "p", d: "M54 76 H62 V66 H70 V76 H78" },
+    { t: "p", d: "M14 44 H34 M86 72 H106" },
+    { t: "p", d: "M98 66 L106 72 L98 78" },
+  ],
+  hardware: [
+    { t: "p", d: "M8 70 H112 M8 78 H112" },
+    { t: "p", d: "M14 30 H34 V90 H14 Z M38 30 H58 V90 H38 Z M62 30 H82 V90 H62 Z M86 30 H106 V90 H86 Z" },
+    { t: "c", cx: 24, cy: 44, r: 5 },
+    { t: "c", cx: 48, cy: 44, r: 5 },
+    { t: "c", cx: 72, cy: 44, r: 5 },
+    { t: "c", cx: 96, cy: 44, r: 5 },
+  ],
   bearings: [
     { t: "c", cx: 60, cy: 60, r: 48 },
     { t: "c", cx: 60, cy: 60, r: 40 },

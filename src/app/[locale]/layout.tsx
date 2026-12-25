@@ -30,7 +30,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const t = await getTranslations({ locale, namespace: "meta" });
   return {
     metadataBase: new URL(site.url),
-    title: { default: t("title"), template: `%s | ${locale === "ar" ? "قمة للأنظمة" : "Qimma Systems"}` },
+    title: { default: t("title"), template: `%s | ${locale === "ar" ? "نوفيرا" : "NOVIRAH"}` },
     description: t("description"),
     alternates: { canonical: `/${locale}`, languages: { en: "/en", ar: "/ar" } },
     openGraph: { title: t("title"), description: t("description"), locale: locale === "ar" ? "ar_AE" : "en_AE", type: "website" },
