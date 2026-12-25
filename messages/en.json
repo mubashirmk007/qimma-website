@@ -497,7 +497,11 @@
     "required": "Fill in your name and message so we can reply.",
     "callUs": "Call",
     "whatsapp": "WhatsApp",
-    "emailUs": "Email"
+    "emailUs": "Email",
+    "sending": "Sending...",
+    "sent": "Thanks, your message has been sent. We will reply by email or phone.",
+    "sendError": "Your message could not be sent. Try WhatsApp, or email us directly at",
+    "emailRequired": "Add your email so we can reply."
   },
   "footer": {
     "about": "Computer systems, software solutions and industrial products trading in the UAE.",
