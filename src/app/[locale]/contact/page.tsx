@@ -2,7 +2,7 @@ import { Suspense, use } from "react";
 import type { Metadata } from "next";
 import { useTranslations } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { Phone, Mail, MessageCircle, Clock } from "lucide-react";
+import { Phone, Mail, MessageCircle } from "lucide-react";
 import Reveal from "@/components/Reveal";
 import ContactForm from "@/components/ContactForm";
 import { site, whatsappLink } from "@/lib/site";
@@ -50,13 +50,6 @@ export default function ContactPage({ params }: { params: Promise<{ locale: stri
               </li>
             ))}
           </ul>
-
-          <div className="mt-8 space-y-3 text-ink-soft">
-            <p className="flex items-center gap-3">
-              <Clock className="size-4 shrink-0 text-teal" aria-hidden />
-              {t("hours")}
-            </p>
-          </div>
         </Reveal>
 
         <Reveal delay={0.15}>

@@ -9,7 +9,6 @@ import SoftwareIcon from "@/components/SoftwareIcon";
 import HardwareCatalog from "@/components/HardwareCatalog";
 import CtaBand from "@/components/CtaBand";
 
-type Stat = { value: string; label: string };
 type Sw = { id: string; name: string; summary: string };
 type Why = { title: string; body: string };
 type Division = { title: string; body: string; href: string };
@@ -30,7 +29,6 @@ export default function HomePage({ params }: { params: Promise<{ locale: string 
   setRequestLocale(locale);
   const t = useTranslations("home");
   const root = useTranslations();
-  const stats = root.raw("stats") as Stat[];
   const software = root.raw("software.items") as Sw[];
   const why = t.raw("why") as Why[];
   const divisions = t.raw("divisions") as Division[];
@@ -39,22 +37,6 @@ export default function HomePage({ params }: { params: Promise<{ locale: string 
     <>
       <Hero />
 
-      {/* Stats */}
-      <section className="border-b border-line bg-white">
-        <dl className="mx-auto grid max-w-7xl grid-cols-2 px-5 md:grid-cols-4 md:px-8">
-          {stats.map((s, i) => (
-            <Reveal
-              key={s.label}
-              delay={i * 0.08}
-              className="border-line py-8 ps-0 pe-4 md:border-e md:py-10 md:ps-6 md:first:ps-0 md:last:border-e-0"
-            >
-              <dt className="sr-only">{s.label}</dt>
-              <dd className="num font-display text-4xl font-semibold text-teal md:text-5xl">{s.value}</dd>
-              <dd className="mt-1 text-sm text-ink-soft">{s.label}</dd>
-            </Reveal>
-          ))}
-        </dl>
-      </section>
 
       {/* Divisions */}
       <section className="mx-auto max-w-7xl px-5 pt-20 md:px-8 md:pt-28">

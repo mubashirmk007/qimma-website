@@ -64,30 +64,12 @@
     "seconds": "sec",
     "passed": "This phase is now live"
   },
-  "stats": [
-    {
-      "value": "7",
-      "label": "business apps, one login"
-    },
-    {
-      "value": "2,400+",
-      "label": "stocked part numbers"
-    },
-    {
-      "value": "24h",
-      "label": "delivery within Dubai and Sharjah"
-    },
-    {
-      "value": "7",
-      "label": "Emirates covered"
-    }
-  ],
   "home": {
     "softwareTitle": "Software for the work you do every day",
     "softwareBody": "Ready-made apps for billing, stock and online sales, plus software and web pages built to your requirements. Every invoice goes out e-invoicing compliant.",
     "softwareLink": "See all software",
     "hardwareTitle": "Industrial instruments and parts, supplied in the UAE",
-    "hardwareBody": "Transmitters, switches, gauges and the spares maintenance teams reorder most, sourced from approved manufacturers and delivered to your site.",
+    "hardwareBody": "Transmitters, switches, gauges and the spares maintenance teams reorder most.",
     "hardwareLink": "View the parts catalogue",
     "whyTitle": "Why businesses choose us",
     "why": [
@@ -96,16 +78,16 @@
         "body": "VAT, e-invoicing, WPS payroll and Arabic invoices are handled from day one, not added later."
       },
       {
-        "title": "Local support in two languages",
-        "body": "Our team in Dubai answers in English and Arabic, by phone, WhatsApp or on site."
+        "title": "Support in two languages",
+        "body": "Talk to us in English or Arabic, by phone, WhatsApp or email."
       },
       {
         "title": "One supplier, fewer invoices",
         "body": "Software, computer systems and industrial products from one account with one monthly statement."
       },
       {
-        "title": "Your data stays in the region",
-        "body": "Hosted on UAE data centres with daily backups and role-based access for your staff."
+        "title": "Practical, not complicated",
+        "body": "Solutions shaped for retail shops, businesses and industrial operations, with support after go-live."
       }
     ],
     "ctaTitle": "Not sure where to start?",
@@ -127,7 +109,7 @@
   },
   "software": {
     "title": "Business software",
-    "intro": "Cloud apps for UAE shops and companies, from a single counter to a multi-branch group, plus software, web pages and computer systems built to your requirements.",
+    "intro": "Cloud apps for UAE shops and companies, plus software, web pages and computer systems built to your requirements.",
     "features": "What it does",
     "demo": "Book a demo",
     "popular": "Most requested",
@@ -252,7 +234,7 @@
   },
   "hardware": {
     "title": "Industrial products",
-    "intro": "Instrumentation, control components and fast-moving spares for factories, plants, workshops, MEP contractors and facility teams. Ask for a quote and we confirm price and stock within one working day.",
+    "intro": "Instrumentation, control components and fast-moving spares for factories, plants, workshops, MEP contractors and facility teams. Send us your requirement and we will quote.",
     "quote": "Request a quote",
     "specs": "Common specifications",
     "filterAll": "All",
@@ -495,7 +477,7 @@
   },
   "contact": {
     "title": "Talk to us",
-    "intro": "Send us a message and the right person will reply, usually within the hour during working days.",
+    "intro": "Send us a message and the right person will reply.",
     "name": "Your name",
     "company": "Company",
     "phone": "Phone",
